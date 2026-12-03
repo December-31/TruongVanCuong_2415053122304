@@ -1,0 +1,9 @@
+package com.example.truongvancuong_2415053122304.model
+
+data class VatTu(
+    val maVatTu_2304: String,
+    val tenVatTu_2304: String,
+    val tonDau_2304: Int,
+    val tenVietTat_2304: String,
+    val nhomPhanLoai_2304: String
+)
