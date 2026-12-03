@@ -7,3 +7,8 @@ data class VatTu(
     val tenVietTat_2304: String,
     val nhomPhanLoai_2304: String
 )
+fun String.chuanHoaTen_2304(): String = this.trim()
+
+fun String.vietTatTen_2304(): String =
+    this.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
+        .joinToString("") { it.first().uppercase() }
